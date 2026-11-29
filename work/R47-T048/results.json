@@ -1,0 +1,86 @@
+{
+  "versions": {
+    "python": "3.14.5",
+    "node": "v26.7.0",
+    "corepack": "0.36.0",
+    "yarn": "4.5.1",
+    "jest": "29.7.0",
+    "typescript": "Version 5.6.3"
+  },
+  "executed": 30,
+  "passed": 30,
+  "cases": {
+    "Real part of a purely real number": "passed",
+    "Real part of a purely imaginary number": "passed",
+    "Real part of a number with real and imaginary part": "passed",
+    "Imaginary part of a purely real number": "passed",
+    "Imaginary part of a purely imaginary number": "passed",
+    "Imaginary part of a number with real and imaginary part": "passed",
+    "Add purely real numbers": "passed",
+    "Add purely imaginary numbers": "passed",
+    "Add numbers with real and imaginary part": "passed",
+    "Subtract purely real numbers": "passed",
+    "Subtract purely imaginary numbers": "passed",
+    "Subtract numbers with real and imaginary part": "passed",
+    "Multiply purely real numbers": "passed",
+    "Multiply imaginary unit": "passed",
+    "Multiply purely imaginary numbers": "passed",
+    "Multiply numbers with real and imaginary part": "passed",
+    "Divide purely real numbers": "passed",
+    "Divide purely imaginary numbers": "passed",
+    "Divide numbers with real and imaginary part": "passed",
+    "Absolute value of a positive purely real number": "passed",
+    "Absolute value of a negative purely real number": "passed",
+    "Absolute value of a purely imaginary number with positive imaginary part": "passed",
+    "Absolute value of a purely imaginary number with negative imaginary part": "passed",
+    "Absolute value of a number with real and imaginary part": "passed",
+    "Conjugate a purely real number": "passed",
+    "Conjugate a purely imaginary number": "passed",
+    "Conjugate a number with real and imaginary part": "passed",
+    "Euler's identity/formula": "passed",
+    "Exponential of 0": "passed",
+    "Exponential of a purely real number": "passed"
+  },
+  "validation": {
+    "real_config": {
+      "exit": 0,
+      "output": "OK: every declared file resolves inside the exercise and exists"
+    },
+    "fixtures": [
+      {
+        "name": "missing-reference",
+        "input": {
+          "example": ".meta/does-not-exist.ts"
+        },
+        "expected": "missing-file: example",
+        "exit": 1,
+        "actual": [
+          "missing-file: example: .meta/does-not-exist.ts"
+        ]
+      },
+      {
+        "name": "missing-test",
+        "input": {
+          "test": "does-not-exist.test.ts"
+        },
+        "expected": "missing-file: test",
+        "exit": 1,
+        "actual": [
+          "missing-file: test: does-not-exist.test.ts"
+        ]
+      },
+      {
+        "name": "outside-exercise",
+        "input": {
+          "solution": "../outside.ts"
+        },
+        "expected": "outside-exercise: solution",
+        "exit": 1,
+        "actual": [
+          "outside-exercise: solution: ../outside.ts"
+        ]
+      }
+    ]
+  },
+  "failed_assertions": []
+}
