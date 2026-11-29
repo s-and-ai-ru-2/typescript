@@ -1,0 +1,17 @@
+[tests] tsc: ✅, tstyche: ❌, jest: ✅, 
+[tests] tsc (compile)
+[tests] tstyche (implementation tests)
+PASS ./pascals-triangle.test.ts
+  Triangle
+    ✓ with one row (1 ms)
+    ✓ with two rows
+    ✓ with three rows
+    ✓ last row (1 ms)
+    ✓ fifth row
+    ✓ twentieth row
+
+Test Suites: 1 passed, 1 total
+Tests:       6 passed, 6 total
+Snapshots:   0 total
+Time:        0.227 s
+Ran all test suites.
