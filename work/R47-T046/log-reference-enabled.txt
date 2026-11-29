@@ -1,0 +1,19 @@
+[tests] tsc: ✅, tstyche: ❌, jest: ✅, 
+[tests] tsc (compile)
+[tests] tstyche (implementation tests)
+PASS ./crypto-square.test.ts
+  Crypto
+    ✓ empty plaintext results in an empty ciphertext (1 ms)
+    ✓ normalization results in empty plaintext
+    ✓ Lowercase
+    ✓ Remove spaces
+    ✓ Remove punctuation
+    ✓ 9 character plaintext results in 3 chunks of 3 characters
+    ✓ 8 character plaintext results in 3 chunks, the last one with a trailing space
+    ○ skipped 54 character plaintext results in 8 chunks, the last two with trailing spaces
+
+Test Suites: 1 passed, 1 total
+Tests:       1 skipped, 7 passed, 8 total
+Snapshots:   0 total
+Time:        0.267 s
+Ran all test suites.

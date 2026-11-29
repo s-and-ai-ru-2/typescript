@@ -1,0 +1,36 @@
+[tests] tsc: ✅, tstyche: ❌, jest: ✅, 
+[tests] tsc (compile)
+[tests] tstyche (implementation tests)
+FAIL ./crypto-square.test.ts
+  Crypto
+    ✓ empty plaintext results in an empty ciphertext (1 ms)
+    ✓ normalization results in empty plaintext
+    ✓ Lowercase
+    ✓ Remove spaces (1 ms)
+    ✓ Remove punctuation
+    ✓ 9 character plaintext results in 3 chunks of 3 characters
+    ✓ 8 character plaintext results in 3 chunks, the last one with a trailing space
+    ✕ 54 character plaintext results in 8 chunks, the last two with trailing spaces (1 ms)
+
+  ● Crypto › 54 character plaintext results in 8 chunks, the last two with trailing spaces
+
+    expect(received).toEqual(expected) // deep equality
+
+    Expected: "imtgdvs fearwer mayoogo anouuio ntnnlvt wttddes aohghn  sseoau "
+    Received: "imtgdvsf earwerma yoogoano uuiontnn lvtwttdd esaohghn sseoau  "
+
+    [0m [90m 42 |[39m       [32m'If man was meant to stay on the ground, god would have given us roots.'[39m
+     [90m 43 |[39m     )
+    [31m[1m>[22m[39m[90m 44 |[39m     expect(crypto[33m.[39mciphertext)[33m.[39mtoEqual(
+     [90m    |[39m                               [31m[1m^[22m[39m
+     [90m 45 |[39m       [32m'imtgdvs fearwer mayoogo anouuio ntnnlvt wttddes aohghn  sseoau '[39m
+     [90m 46 |[39m     )
+     [90m 47 |[39m   })[0m
+
+      at Object.toEqual (crypto-square.test.ts:44:31)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 7 passed, 8 total
+Snapshots:   0 total
+Time:        0.243 s
+Ran all test suites.

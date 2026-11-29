@@ -1,0 +1,251 @@
+{
+  "versions": {
+    "python": "3.14.5",
+    "node": "v26.7.0",
+    "corepack": "0.36.0",
+    "yarn": "4.5.1",
+    "jest": "29.7.0",
+    "typescript": "Version 5.6.3"
+  },
+  "cases": [
+    {
+      "title": "empty plaintext results in an empty ciphertext",
+      "input": "",
+      "expected": "",
+      "reference": "passed",
+      "alternative": "passed"
+    },
+    {
+      "title": "normalization results in empty plaintext",
+      "input": "... --- ...",
+      "expected": "",
+      "reference": "passed",
+      "alternative": "passed"
+    },
+    {
+      "title": "Lowercase",
+      "input": "A",
+      "expected": "a",
+      "reference": "passed",
+      "alternative": "passed"
+    },
+    {
+      "title": "Remove spaces",
+      "input": "  b ",
+      "expected": "b",
+      "reference": "passed",
+      "alternative": "passed"
+    },
+    {
+      "title": "Remove punctuation",
+      "input": "@1,%!",
+      "expected": "1",
+      "reference": "passed",
+      "alternative": "passed"
+    },
+    {
+      "title": "9 character plaintext results in 3 chunks of 3 characters",
+      "input": "This is fun!",
+      "expected": "tsf hiu isn",
+      "reference": "passed",
+      "alternative": "passed"
+    },
+    {
+      "title": "8 character plaintext results in 3 chunks, the last one with a trailing space",
+      "input": "Chill out.",
+      "expected": "clu hlt io ",
+      "reference": "passed",
+      "alternative": "passed"
+    },
+    {
+      "title": "54 character plaintext results in 8 chunks, the last two with trailing spaces",
+      "input": "If man was meant to stay on the ground, god would have given us roots.",
+      "expected": "imtgdvs fearwer mayoogo anouuio ntnnlvt wttddes aohghn  sseoau ",
+      "reference": "failed",
+      "alternative": "passed"
+    }
+  ],
+  "runs": [
+    {
+      "impl": "reference",
+      "mode": "enabled",
+      "exit_code": 0,
+      "executed": 7,
+      "passed": 7,
+      "declared": 8,
+      "expected_executed": 7,
+      "cases": [
+        {
+          "title": "empty plaintext results in an empty ciphertext",
+          "status": "passed"
+        },
+        {
+          "title": "normalization results in empty plaintext",
+          "status": "passed"
+        },
+        {
+          "title": "Lowercase",
+          "status": "passed"
+        },
+        {
+          "title": "Remove spaces",
+          "status": "passed"
+        },
+        {
+          "title": "Remove punctuation",
+          "status": "passed"
+        },
+        {
+          "title": "9 character plaintext results in 3 chunks of 3 characters",
+          "status": "passed"
+        },
+        {
+          "title": "8 character plaintext results in 3 chunks, the last one with a trailing space",
+          "status": "passed"
+        },
+        {
+          "title": "54 character plaintext results in 8 chunks, the last two with trailing spaces",
+          "status": "pending"
+        }
+      ],
+      "failures": {}
+    },
+    {
+      "impl": "reference",
+      "mode": "strict",
+      "exit_code": 253,
+      "executed": 8,
+      "passed": 7,
+      "declared": 8,
+      "expected_executed": 8,
+      "cases": [
+        {
+          "title": "empty plaintext results in an empty ciphertext",
+          "status": "passed"
+        },
+        {
+          "title": "normalization results in empty plaintext",
+          "status": "passed"
+        },
+        {
+          "title": "Lowercase",
+          "status": "passed"
+        },
+        {
+          "title": "Remove spaces",
+          "status": "passed"
+        },
+        {
+          "title": "Remove punctuation",
+          "status": "passed"
+        },
+        {
+          "title": "9 character plaintext results in 3 chunks of 3 characters",
+          "status": "passed"
+        },
+        {
+          "title": "8 character plaintext results in 3 chunks, the last one with a trailing space",
+          "status": "passed"
+        },
+        {
+          "title": "54 character plaintext results in 8 chunks, the last two with trailing spaces",
+          "status": "failed"
+        }
+      ],
+      "failures": {
+        "54 character plaintext results in 8 chunks, the last two with trailing spaces": [
+          "Error: expect(received).toEqual(expected) // deep equality\n\nExpected: \"imtgdvs fearwer mayoogo anouuio ntnnlvt wttddes aohghn  sseoau \"\nReceived: \"imtgdvsf earwerma yoogoano uuiontnn lvtwttdd esaohghn sseoau  \"\n    at Object.toEqual (/private/var/folders/k2/g_w67tyd3355krdhxqvg7k9c0000gn/T/r47t046-o6wyb2n4/crypto-square/crypto-square.test.ts:44:31)\n    at Promise.then.completed (/Users/arsharyan/.yarn/berry/cache/jest-circus-npm-29.7.0-f7679858c6-10.zip/node_modules/jest-circus/build/utils.js:298:28)\n    at new Promise (<anonymous>)\n    at callAsyncCircusFn (/Users/arsharyan/.yarn/berry/cache/"
+        ]
+      }
+    },
+    {
+      "impl": "alternative",
+      "mode": "enabled",
+      "exit_code": 0,
+      "executed": 7,
+      "passed": 7,
+      "declared": 8,
+      "expected_executed": 7,
+      "cases": [
+        {
+          "title": "empty plaintext results in an empty ciphertext",
+          "status": "passed"
+        },
+        {
+          "title": "normalization results in empty plaintext",
+          "status": "passed"
+        },
+        {
+          "title": "Lowercase",
+          "status": "passed"
+        },
+        {
+          "title": "Remove spaces",
+          "status": "passed"
+        },
+        {
+          "title": "Remove punctuation",
+          "status": "passed"
+        },
+        {
+          "title": "9 character plaintext results in 3 chunks of 3 characters",
+          "status": "passed"
+        },
+        {
+          "title": "8 character plaintext results in 3 chunks, the last one with a trailing space",
+          "status": "passed"
+        },
+        {
+          "title": "54 character plaintext results in 8 chunks, the last two with trailing spaces",
+          "status": "pending"
+        }
+      ],
+      "failures": {}
+    },
+    {
+      "impl": "alternative",
+      "mode": "strict",
+      "exit_code": 0,
+      "executed": 8,
+      "passed": 8,
+      "declared": 8,
+      "expected_executed": 8,
+      "cases": [
+        {
+          "title": "empty plaintext results in an empty ciphertext",
+          "status": "passed"
+        },
+        {
+          "title": "normalization results in empty plaintext",
+          "status": "passed"
+        },
+        {
+          "title": "Lowercase",
+          "status": "passed"
+        },
+        {
+          "title": "Remove spaces",
+          "status": "passed"
+        },
+        {
+          "title": "Remove punctuation",
+          "status": "passed"
+        },
+        {
+          "title": "9 character plaintext results in 3 chunks of 3 characters",
+          "status": "passed"
+        },
+        {
+          "title": "8 character plaintext results in 3 chunks, the last one with a trailing space",
+          "status": "passed"
+        },
+        {
+          "title": "54 character plaintext results in 8 chunks, the last two with trailing spaces",
+          "status": "passed"
+        }
+      ],
+      "failures": {}
+    }
+  ],
+  "failed_assertions": []
+}
