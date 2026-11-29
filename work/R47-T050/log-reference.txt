@@ -1,0 +1,37 @@
+[tests] tsc: ✅, tstyche: ❌, jest: ✅, 
+[tests] tsc (compile)
+[tests] tstyche (implementation tests)
+PASS ./kindergarten-garden.test.ts
+  partial Garden
+    ✓ garden with single student (1 ms)
+    ✓ different garden with single student
+    ✓ garden with two students
+    multiple students for the same garden with three students
+      ✓ second student's garden
+      ✓ third student's garden (1 ms)
+  full garden
+    ✓ for Alice, first student's garden
+    ✓ for Bob, second student's garden
+    ✓ for Charlie
+    ✓ for David
+    ✓ for Eve
+    ✓ for Fred
+    ✓ for Ginny
+    ✓ for Harriet
+    ✓ for Ileana (1 ms)
+    ✓ for Joseph
+    ✓ for Kincaid, second to last student's garden
+    ✓ for Larry, last student's garden
+  disordered class
+    ✓ for Patricia
+    ✓ for Roger
+    ✓ for Samantha
+    ✓ for Xander
+  Two gardens, different students
+    ✓ Bob and Charlie for each garden
+
+Test Suites: 1 passed, 1 total
+Tests:       22 passed, 22 total
+Snapshots:   0 total
+Time:        0.235 s
+Ran all test suites.
