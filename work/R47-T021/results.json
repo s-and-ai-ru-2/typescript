@@ -1,0 +1,102 @@
+{
+  "task": "R47-T021",
+  "exercise": "exercises/practice/line-up",
+  "config_paths": {
+    "solution": "line-up.ts",
+    "test": "line-up.test.ts",
+    "example": ".meta/proof.ci.ts"
+  },
+  "learner_stub_unsolved": true,
+  "toml_parsed": true,
+  "inclusion_counts": {
+    "before": {
+      "total": 19,
+      "included": 19,
+      "excluded": 0
+    },
+    "after": {
+      "total": 19,
+      "included": 19,
+      "excluded": 0
+    },
+    "changed_inclusions": 0
+  },
+  "test_run": {
+    "command": [
+      "corepack",
+      "yarn",
+      "node",
+      "test-runner.mjs"
+    ],
+    "install_exit_code": 0,
+    "test_exit_code": 0,
+    "executed_cases": 19,
+    "passed_cases": 19,
+    "failed_cases": 0
+  },
+  "selected_cases": [
+    {
+      "uuid": "7760d1b8-4864-4db4-953b-0fa7c047dbc0",
+      "description": "format smallest non-exceptional ordinal numeral 4",
+      "input": {
+        "name": "Gianna",
+        "number": 4
+      },
+      "expected": "Gianna, you are the 4th customer we serve today. Thank you!",
+      "actual_passed_in_jest": true,
+      "toml_comment": "Included (not excluded): enabled as it('format smallest non-exceptional ordinal numeral 4') in line-up.test.ts; proof.ci.ts computes 4 % 100 === 4 and 4 % 10 === 4, falling through to default 'th' in getSuffix and template-literal formatting."
+    },
+    {
+      "uuid": "e8b7c715-6baa-4f7b-8fb3-2fa48044ab7a",
+      "description": "format greatest single digit non-exceptional ordinal numeral 9",
+      "input": {
+        "name": "Maarten",
+        "number": 9
+      },
+      "expected": "Maarten, you are the 9th customer we serve today. Thank you!",
+      "actual_passed_in_jest": true,
+      "toml_comment": "Included (not excluded): present as xit('format greatest single digit non-exceptional ordinal numeral 9') in line-up.test.ts for progressive unlocking; proof.ci.ts computes 9 % 100 === 9 and 9 % 10 === 9, falling through to default 'th' in getSuffix and template-literal formatting."
+    },
+    {
+      "uuid": "f370aae9-7ae7-4247-90ce-e8ff8c6934df",
+      "description": "format non-exceptional ordinal numeral 5",
+      "input": {
+        "name": "Petronila",
+        "number": 5
+      },
+      "expected": "Petronila, you are the 5th customer we serve today. Thank you!",
+      "actual_passed_in_jest": true,
+      "toml_comment": "Included (not excluded): present as xit('format non-exceptional ordinal numeral 5') in line-up.test.ts for progressive unlocking; proof.ci.ts computes 5 % 100 === 5 and 5 % 10 === 5, falling through to default 'th' in getSuffix and template-literal formatting."
+    }
+  ],
+  "all_passed_cases": [
+    "format smallest non-exceptional ordinal numeral 4",
+    "format greatest single digit non-exceptional ordinal numeral 9",
+    "format non-exceptional ordinal numeral 5",
+    "format non-exceptional ordinal numeral 6",
+    "format non-exceptional ordinal numeral 7",
+    "format non-exceptional ordinal numeral 8",
+    "format exceptional ordinal numeral 1",
+    "format exceptional ordinal numeral 2",
+    "format exceptional ordinal numeral 3",
+    "format smallest two digit non-exceptional ordinal numeral 10",
+    "format non-exceptional ordinal numeral 11",
+    "format non-exceptional ordinal numeral 12",
+    "format non-exceptional ordinal numeral 13",
+    "format exceptional ordinal numeral 21",
+    "format exceptional ordinal numeral 62",
+    "format exceptional ordinal numeral 100",
+    "format exceptional ordinal numeral 101",
+    "format exceptional ordinal numeral 112",
+    "format exceptional ordinal numeral 123"
+  ],
+  "tool_versions": {
+    "python": "3.15.2",
+    "node": "v26.13.1",
+    "npm": "11.20.0",
+    "corepack": "0.36.0",
+    "yarn": "4.5.1",
+    "jest": "29.7.0",
+    "typescript": "Version 5.6.3"
+  }
+}
