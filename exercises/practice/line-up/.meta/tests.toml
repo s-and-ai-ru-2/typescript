@@ -11,12 +11,15 @@
 
 [7760d1b8-4864-4db4-953b-0fa7c047dbc0]
 description = "format smallest non-exceptional ordinal numeral 4"
+comment = "Included (not excluded): enabled as it('format smallest non-exceptional ordinal numeral 4') in line-up.test.ts; proof.ci.ts computes 4 % 100 === 4 and 4 % 10 === 4, falling through to default 'th' in getSuffix and template-literal formatting."
 
 [e8b7c715-6baa-4f7b-8fb3-2fa48044ab7a]
 description = "format greatest single digit non-exceptional ordinal numeral 9"
+comment = "Included (not excluded): present as xit('format greatest single digit non-exceptional ordinal numeral 9') in line-up.test.ts for progressive unlocking; proof.ci.ts computes 9 % 100 === 9 and 9 % 10 === 9, falling through to default 'th' in getSuffix and template-literal formatting."
 
 [f370aae9-7ae7-4247-90ce-e8ff8c6934df]
 description = "format non-exceptional ordinal numeral 5"
+comment = "Included (not excluded): present as xit('format non-exceptional ordinal numeral 5') in line-up.test.ts for progressive unlocking; proof.ci.ts computes 5 % 100 === 5 and 5 % 10 === 5, falling through to default 'th' in getSuffix and template-literal formatting."
 
 [37f10dea-42a2-49de-bb92-0b690b677908]
 description = "format non-exceptional ordinal numeral 6"
