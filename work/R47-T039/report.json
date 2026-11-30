@@ -1,0 +1,27 @@
+{
+  "task": "R47-T039",
+  "exercise": "exercises/practice/isbn-verifier",
+  "tool_versions": {
+    "node": "v26.5.0",
+    "yarn": "4.5.1",
+    "python": "3.9.6"
+  },
+  "stub_sha256": "d8820f3f7d5560e227f5983d0ec6da948160759add7123bcf324e4e07047ef38",
+  "reference_run": {
+    "status": "ok",
+    "passed": 22,
+    "total": 22,
+    "returncode": 0,
+    "named_cases_verified": [
+      "valid isbn",
+      "invalid isbn check digit",
+      "valid isbn with a check digit of 10"
+    ]
+  },
+  "failing_reference_run": {
+    "returncode": 1
+  },
+  "zero_test_run": {
+    "returncode": 1
+  }
+}
