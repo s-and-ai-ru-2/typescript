@@ -1,0 +1,30 @@
+{
+  "task": "R47-T036",
+  "exercise": "exercises/practice/robot-simulator",
+  "tool_versions": {
+    "node": "v26.5.0",
+    "yarn": "4.5.1",
+    "python": "3.9.6"
+  },
+  "stub_sha256": "6c4485bcd1eac2ce208e84c0095e1fbe84b9dfc1f8f49b08ad45f6ece7a7c203",
+  "reference": {
+    "returncode": 0,
+    "passed": 22,
+    "total": 22,
+    "named_cases_verified": [
+      "facing north by default",
+      "facing east",
+      "facing west, at origin"
+    ]
+  },
+  "alternative": {
+    "returncode": 0,
+    "passed": 22,
+    "total": 22,
+    "named_cases_verified": [
+      "facing north by default",
+      "facing east",
+      "facing west, at origin"
+    ]
+  }
+}
