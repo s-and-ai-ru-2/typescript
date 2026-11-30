@@ -1,0 +1,83 @@
+{
+  "task": "R47-T022",
+  "exercise": "exercises/practice/circular-buffer",
+  "config_paths": {
+    "solution": "circular-buffer.ts",
+    "test": "circular-buffer.test.ts",
+    "example": ".meta/proof.ci.ts"
+  },
+  "learner_stub_unsolved": true,
+  "toml_parsed": true,
+  "toml_case_count": 14,
+  "two_generation_comparison": {
+    "hand_maintained_no_generator": true,
+    "copies_match_after_timestamp_normalization": true,
+    "byte_identical": true,
+    "timestamp_differences_found": 0
+  },
+  "test_run": {
+    "command": [
+      "corepack",
+      "yarn",
+      "node",
+      "test-runner.mjs"
+    ],
+    "install_exit_code": 0,
+    "test_exit_code": 0,
+    "executed_cases": 10,
+    "passed_cases": 10,
+    "failed_cases": 0
+  },
+  "anchored_cases": [
+    {
+      "test_name": "reading an empty buffer throws a BufferEmptyError",
+      "toml_uuids": [
+        "28268ed4-4ff3-45f3-820e-895b44d53dfa"
+      ],
+      "input": "new CircularBuffer<string>(1); buffer.read()",
+      "expected": "throws BufferEmptyError",
+      "actual_passed_in_jest": true
+    },
+    {
+      "test_name": "write and read back one item",
+      "toml_uuids": [
+        "2e6db04a-58a1-425d-ade8-ac30b5f318f3",
+        "90741fe8-a448-45ce-be2b-de009a24c144"
+      ],
+      "input": "new CircularBuffer<string>(1); buffer.write('1'); buffer.read(); buffer.read()",
+      "expected": "returns '1', then throws BufferEmptyError",
+      "actual_passed_in_jest": true
+    },
+    {
+      "test_name": "write and read back multiple items",
+      "toml_uuids": [
+        "be0e62d5-da9c-47a8-b037-5db21827baa7",
+        "90741fe8-a448-45ce-be2b-de009a24c144"
+      ],
+      "input": "new CircularBuffer<string>(2); buffer.write('1'); buffer.write('2'); buffer.read(); buffer.read(); buffer.read()",
+      "expected": "returns '1', '2', then throws BufferEmptyError",
+      "actual_passed_in_jest": true
+    }
+  ],
+  "all_passed_cases": [
+    "reading an empty buffer throws a BufferEmptyError",
+    "write and read back one item",
+    "write and read back multiple items",
+    "clearing a buffer",
+    "alternate write and read",
+    "reads back oldest item",
+    "writing to a full buffer throws a BufferFullError",
+    "forced writes over write oldest item in a full buffer",
+    "forced writes act like write in a non-full buffer",
+    "alternate force write and read into full buffer"
+  ],
+  "tool_versions": {
+    "python": "3.15.2",
+    "node": "v26.13.1",
+    "npm": "11.20.0",
+    "corepack": "0.36.0",
+    "yarn": "4.5.1",
+    "jest": "29.7.0",
+    "typescript": "Version 5.6.3"
+  }
+}
