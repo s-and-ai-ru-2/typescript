@@ -4,12 +4,15 @@
 
 [1575d549-e502-46d4-a8e1-6b7bec6123d8]
 description = "the sound for 1 is 1"
+comment = "Included, no language limitation. Test 'converts 1': convert(1) must equal '1'. In .meta/proof.ci.ts the remainders 1 % 3, 1 % 5 and 1 % 7 are all 1, so no `converted += ...` branch runs, '' is falsy, and the ternary falls back to drops.toString(), which gives '1'."
 
 [1f51a9f9-4895-4539-b182-d7b0a5ab2913]
 description = "the sound for 3 is Pling"
+comment = "Included, no language limitation. Test 'converts 3': convert(3) must equal 'Pling'. In .meta/proof.ci.ts 3 % 3 === 0 is true so `converted += 'Pling'` runs; 3 % 5 and 3 % 7 are 3, not 0, so nothing else is appended and the non-empty (truthy) string is returned instead of drops.toString()."
 
 [2d9bfae5-2b21-4bcd-9629-c8c0e388f3e0]
 description = "the sound for 5 is Plang"
+comment = "Included, no language limitation. Test 'converts 5': convert(5) must equal 'Plang'. In .meta/proof.ci.ts 5 % 5 === 0 is true so `converted += 'Plang'` runs; 5 % 3 is 2 and 5 % 7 is 5, not 0, so only 'Plang' is returned (truthy, so the drops.toString() fallback is skipped)."
 
 [d7e60daa-32ef-4c23-b688-2abff46c4806]
 description = "the sound for 7 is Plong"
