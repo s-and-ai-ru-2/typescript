@@ -1,0 +1,34 @@
+{
+  "task": "R47-T037",
+  "exercise": "exercises/practice/prism",
+  "tool_versions": {
+    "node": "v26.5.0",
+    "yarn": "4.5.1",
+    "python": "3.9.6"
+  },
+  "stub_sha256": "e0b44600fb8e4ff2fb04ba70fa50eb59e432600ac6ee57cb1480bef0f406c591",
+  "tests": {
+    "returncode": 0,
+    "passed": 14,
+    "total": 14,
+    "named_cases_verified": [
+      "zero prisms",
+      "one prism one hit",
+      "one prism zero hits"
+    ]
+  },
+  "micro_examples": {
+    "expected": {
+      "pickNearestHit": 2,
+      "pickNearestEmpty": null,
+      "pitfallFalsyZero": "none",
+      "strictZero": "hit:0"
+    },
+    "actual": {
+      "pickNearestHit": 2,
+      "pickNearestEmpty": null,
+      "pitfallFalsyZero": "none",
+      "strictZero": "hit:0"
+    }
+  }
+}
