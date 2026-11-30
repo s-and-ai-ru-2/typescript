@@ -1,0 +1,41 @@
+{
+  "task": "R47-T032",
+  "exercise": "practice/accumulate",
+  "test_source_is_maintained": true,
+  "tests_toml_exists": false,
+  "generated_timestamp_normalization": "not applicable; no test generator or generated timestamp",
+  "prepared_test_files_identical": true,
+  "expected_case_names": [
+    "accumulation empty",
+    "accumulate squares",
+    "accumulate upcases",
+    "accumulate reversed strings",
+    "accumulate recursively"
+  ],
+  "expected_case_count": 5,
+  "runs": [
+    {
+      "copy": 1,
+      "install_returncode": 0,
+      "test_returncode": 0,
+      "jest_counts": {
+        "total": 5,
+        "passed": 5,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "copy": 2,
+      "install_returncode": 0,
+      "test_returncode": 0,
+      "jest_counts": {
+        "total": 5,
+        "passed": 5,
+        "failed": 0,
+        "skipped": 0
+      }
+    }
+  ],
+  "all_assertions_passed": true
+}

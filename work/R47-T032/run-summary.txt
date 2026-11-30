@@ -1,0 +1,4 @@
+PASS: 5 cases were enabled and executed in each fresh copy.
+PASS: both prepared test files were byte-for-byte identical.
+PASS: both reference runs exited successfully with zero skipped or failed cases.
+Evidence saved under /Users/riyaaah/typescript/work/R47-T032.

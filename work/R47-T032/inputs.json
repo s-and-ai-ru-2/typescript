@@ -1,0 +1,43 @@
+{
+  "task": "R47-T032",
+  "exercise": "practice/accumulate",
+  "configured_paths": {
+    "solution": "accumulate.ts",
+    "test": "accumulate.test.ts",
+    "example": ".meta/proof.ci.ts"
+  },
+  "tests_toml_exists": false,
+  "test_source": "accumulate.test.ts",
+  "test_cases": [
+    "accumulation empty",
+    "accumulate squares",
+    "accumulate upcases",
+    "accumulate reversed strings",
+    "accumulate recursively"
+  ],
+  "anchor_cases": [
+    "accumulation empty",
+    "accumulate squares",
+    "accumulate upcases"
+  ],
+  "expected_case_count": 5,
+  "expected_results": {
+    "accumulation empty": [],
+    "accumulate squares": [
+      1,
+      4,
+      9
+    ],
+    "accumulate upcases": [
+      "HELLO",
+      "WORLD"
+    ]
+  },
+  "test_command": [
+    "corepack",
+    "yarn",
+    "test"
+  ],
+  "preparation": "copy exercise, substitute proof.ci.ts for solution, enable xit cases",
+  "comparison": "prepared maintained test files must be byte-for-byte identical"
+}
