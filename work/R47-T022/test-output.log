@@ -1,0 +1,22 @@
+[tests] tsc: ✅, tstyche: ❌, jest: ✅, 
+[tests] tsc (compile)
+[tests] tstyche (implementation tests)
+
+PASS ./circular-buffer.test.ts
+  CircularBuffer
+    ✓ reading an empty buffer throws a BufferEmptyError (3 ms)
+    ✓ write and read back one item
+    ✓ write and read back multiple items (1 ms)
+    ✓ clearing a buffer
+    ✓ alternate write and read
+    ✓ reads back oldest item
+    ✓ writing to a full buffer throws a BufferFullError
+    ✓ forced writes over write oldest item in a full buffer
+    ✓ forced writes act like write in a non-full buffer
+    ✓ alternate force write and read into full buffer
+
+Test Suites: 1 passed, 1 total
+Tests:       10 passed, 10 total
+Snapshots:   0 total
+Time:        0.215 s
+Ran all test suites.
