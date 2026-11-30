@@ -1,0 +1,140 @@
+{
+  "exercise": "practice/darts",
+  "input_domain": "One dart toss: two real coordinates (x, y)",
+  "cases": [
+    {
+      "case": "Missed target",
+      "input": {
+        "x": -9.0,
+        "y": 9.0
+      },
+      "expected": 0.0,
+      "reference_calculated": 0,
+      "reference_matches_expected": true
+    },
+    {
+      "case": "On the outer circle",
+      "input": {
+        "x": 0.0,
+        "y": 10.0
+      },
+      "expected": 1.0,
+      "reference_calculated": 1,
+      "reference_matches_expected": true
+    },
+    {
+      "case": "On the middle circle",
+      "input": {
+        "x": -5.0,
+        "y": 0.0
+      },
+      "expected": 5.0,
+      "reference_calculated": 5,
+      "reference_matches_expected": true
+    },
+    {
+      "case": "On the inner circle",
+      "input": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "expected": 10.0,
+      "reference_calculated": 10,
+      "reference_matches_expected": true
+    },
+    {
+      "case": "Exactly on centre",
+      "input": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "expected": 10.0,
+      "reference_calculated": 10,
+      "reference_matches_expected": true
+    },
+    {
+      "case": "Near the centre",
+      "input": {
+        "x": -0.1,
+        "y": -0.1
+      },
+      "expected": 10.0,
+      "reference_calculated": 10,
+      "reference_matches_expected": true
+    },
+    {
+      "case": "Just within the inner circle",
+      "input": {
+        "x": 0.7,
+        "y": 0.7
+      },
+      "expected": 10.0,
+      "reference_calculated": 10,
+      "reference_matches_expected": true
+    },
+    {
+      "case": "Just outside the inner circle",
+      "input": {
+        "x": 0.8,
+        "y": -0.8
+      },
+      "expected": 5.0,
+      "reference_calculated": 5,
+      "reference_matches_expected": true
+    },
+    {
+      "case": "Just within the middle circle",
+      "input": {
+        "x": -3.5,
+        "y": 3.5
+      },
+      "expected": 5.0,
+      "reference_calculated": 5,
+      "reference_matches_expected": true
+    },
+    {
+      "case": "Just outside the middle circle",
+      "input": {
+        "x": -3.6,
+        "y": -3.6
+      },
+      "expected": 1.0,
+      "reference_calculated": 1,
+      "reference_matches_expected": true
+    },
+    {
+      "case": "Just within the outer circle",
+      "input": {
+        "x": -7.0,
+        "y": 7.0
+      },
+      "expected": 1.0,
+      "reference_calculated": 1,
+      "reference_matches_expected": true
+    },
+    {
+      "case": "Just outside the outer circle",
+      "input": {
+        "x": 7.1,
+        "y": -7.1
+      },
+      "expected": 0.0,
+      "reference_calculated": 0,
+      "reference_matches_expected": true
+    },
+    {
+      "case": "Asymmetric position between the inner and middle circles",
+      "input": {
+        "x": 0.5,
+        "y": -4.0
+      },
+      "expected": 5.0,
+      "reference_calculated": 5,
+      "reference_matches_expected": true
+    }
+  ],
+  "enabled_disabled_cases": 12,
+  "test_command": "corepack yarn test (CI=1)",
+  "child_return_code": 0,
+  "test_output": "[tests] tsc: \u2705, tstyche: \u274c, jest: \u2705, \n[tests] tsc (compile)\n[tests] tstyche (implementation tests)\nPASS ./darts.test.ts\n  Darts\n    \u2713 Missed target\n    \u2713 On the outer circle\n    \u2713 On the middle circle\n    \u2713 On the inner circle\n    \u2713 Exactly on centre\n    \u2713 Near the centre\n    \u2713 Just within the inner circle\n    \u2713 Just outside the inner circle\n    \u2713 Just within the middle circle\n    \u2713 Just outside the middle circle\n    \u2713 Just within the outer circle\n    \u2713 Just outside the outer circle\n    \u2713 Asymmetric position between the inner and middle circles\n\nTest Suites: 1 passed, 1 total\nTests:       13 passed, 13 total\nSnapshots:   0 total\nTime:        0.197 s\nRan all test suites.\n"
+}
