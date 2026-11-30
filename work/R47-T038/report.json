@@ -1,0 +1,52 @@
+{
+  "task": "R47-T038",
+  "exercise": "exercises/practice/dnd-character",
+  "tool_versions": {
+    "node": "v26.5.0",
+    "yarn": "4.5.1",
+    "python": "3.9.6"
+  },
+  "stub_sha256": "2949b3e76d88778515a25f18f0748b33b9246d753a615ba32f179dd430020aa7",
+  "real_config": {
+    "status": "ok",
+    "resolved": {
+      "solution": [
+        "dnd-character.ts"
+      ],
+      "test": [
+        "dnd-character.test.ts"
+      ],
+      "example": [
+        ".meta/proof.ci.ts"
+      ],
+      "editor": []
+    }
+  },
+  "invalid_fixtures": [
+    {
+      "fixture": "missing_reference",
+      "returncode": 1,
+      "stderr": "ERROR: Missing example file: .meta/missing.ci.ts (resolved /Users/sherlockholmes/Downloads/anuj-sir/typescript/exercises/practice/dnd-character/.meta/missing.ci.ts)"
+    },
+    {
+      "fixture": "missing_test",
+      "returncode": 1,
+      "stderr": "ERROR: Missing test file: missing.test.ts (resolved /Users/sherlockholmes/Downloads/anuj-sir/typescript/exercises/practice/dnd-character/missing.test.ts)"
+    },
+    {
+      "fixture": "outside_exercise",
+      "returncode": 1,
+      "stderr": "ERROR: Outside-exercise or parent-traversal path in 'solution': ../outside.ts"
+    }
+  ],
+  "tests": {
+    "returncode": 0,
+    "passed": 25,
+    "total": 25,
+    "named_cases_verified": [
+      "Ability modifier for score 3 is -4",
+      "Ability modifier for score 4 is -3",
+      "Ability modifier for score 5 is -3"
+    ]
+  }
+}
