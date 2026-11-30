@@ -1,0 +1,32 @@
+{
+  "task": "R47-T040",
+  "exercise": "exercises/practice/roman-numerals",
+  "tool_versions": {
+    "node": "v26.5.0",
+    "yarn": "4.5.1",
+    "python": "3.9.6"
+  },
+  "stub_sha256": "83fba241a75bc391f7b0b5304a33f817197e6ff68d2cc0fdc0aa2a0b4b5041b3",
+  "tests": {
+    "returncode": 0,
+    "passed": 27,
+    "total": 27,
+    "named_cases_verified": [
+      "converts 1",
+      "converts 2",
+      "converts 3"
+    ],
+    "reproduced_cases": {
+      "expected": {
+        "1": "I",
+        "2": "II",
+        "3": "III"
+      },
+      "actual": {
+        "1": "I",
+        "2": "II",
+        "3": "III"
+      }
+    }
+  }
+}
